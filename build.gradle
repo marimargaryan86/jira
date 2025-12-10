@@ -1,0 +1,23 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+task hello {
+    doLast {
+        println '======================================'
+        println 'Hello from TeamCity!'
+        println 'Jira Cloud Integration Test Build'
+        println '======================================'
+    }
+}
+
+task testBuild {
+    doLast {
+        println 'Build completed successfully!'
+        println "Build time: ${new Date()}"
+    }
+}
